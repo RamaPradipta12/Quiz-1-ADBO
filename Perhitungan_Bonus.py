@@ -41,4 +41,4 @@ print(f"\nTotal Bonus Seluruh Karyawan: Rp{total_bonus:,.0f}")
 
 
 print(f"{budi.nama}: Rp{pendapatan_budi:,.0f}")
-print(f"{sita.nama}: Rp{pendapatan_sita:,.0f}")
+print(f"{sita.nama}: Rp{pendapatan_sita:,.0f}")# Quiz-1-ADBO
